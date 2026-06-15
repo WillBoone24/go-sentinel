@@ -1,0 +1,64 @@
+# GoSentinel Signature Rules
+# Format: key: value blocks separated by blank lines
+# Fields: name, severity, protocol, src_port, dst_port, src_ip, dst_ip, tcp_flag
+
+name: Metasploit default port
+severity: HIGH
+protocol: TCP
+dst_port: 4444
+
+name: Metasploit reverse shell
+severity: HIGH
+protocol: TCP
+src_port: 4444
+
+name: NetCat common backdoor port
+severity: HIGH
+protocol: TCP
+dst_port: 1337
+
+name: DNS over non-standard port
+severity: MEDIUM
+protocol: UDP
+dst_port: 5353
+
+name: FTP cleartext login
+severity: MEDIUM
+protocol: TCP
+dst_port: 21
+
+name: Telnet cleartext
+severity: MEDIUM
+protocol: TCP
+dst_port: 23
+
+name: SMB potential lateral movement
+severity: HIGH
+protocol: TCP
+dst_port: 445
+
+name: RDP exposed
+severity: MEDIUM
+protocol: TCP
+dst_port: 3389
+
+name: MySQL exposed
+severity: LOW
+protocol: TCP
+dst_port: 3306
+
+name: Redis exposed
+severity: MEDIUM
+protocol: TCP
+dst_port: 6379
+
+name: Elasticsearch exposed
+severity: MEDIUM
+protocol: TCP
+dst_port: 9200
+
+name: SYN with no ACK on high port
+severity: LOW
+protocol: TCP
+tcp_flag: SYN
+dst_port: 8888

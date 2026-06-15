@@ -1,0 +1,21 @@
+# Go binaries
+sentinel
+gosentinel
+*.exe
+
+# Packet captures
+*.pcap
+
+# Windows metadata
+*:Zone.Identifier
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Build output
+bin/
+dist/
